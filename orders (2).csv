@@ -1,0 +1,4 @@
+Order ID,Date and time,Customer name,Customer ID,Items,Total quantity,Offer codes,Subtotal,Discount,VAT,Final amount,Paid
+094B4653,2026-12-05 17:39,Caroline,XYZ2027,Chocolate Cake x3 @ 8.00,3,,24.00,0.00,1.20,25.20,yes
+49A67254,2026-12-05 17:40,Nandika,XYZ2027,Hot Chocolate x5 @ 10.00,5,WINTER2026,50.00,0.00,2.50,52.50,yes
+8BE41EFA,2026-12-06 04:25,Priya,ABC2027,Croissant x4 @ 7.00; Chocolate Cake x1 @ 10.00,5,SAVE20,38.00,0.00,1.90,39.90,yes
